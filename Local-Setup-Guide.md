@@ -14,3 +14,16 @@ Make sure you have the following installed on your machine:
 ```bash
 git clone [https://github.com/ruchitdonga/Al-Based-Crop-Recommendation-for-Farmers.git](https://github.com/ruchitdonga/Al-Based-Crop-Recommendation-for-Farmers.git)
 cd Al-Based-Crop-Recommendation-for-Farmers
+
+
+python -m venv venv
+# On Windows use: venv\Scripts\activate
+# On Mac/Linux use: source venv/bin/activate
+
+
+pip install -r requirements.txt
+
+
+python app.py
+
+

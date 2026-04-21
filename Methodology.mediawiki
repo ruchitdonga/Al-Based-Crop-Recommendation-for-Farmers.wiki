@@ -1,0 +1,14 @@
+# Methodology / Working
+
+## Step-by-Step Working
+1. **Data Gathering:** Import the crop recommendation dataset containing N, P, K, temperature, humidity, pH, and rainfall.
+2. **Exploratory Data Analysis (EDA):** Analyze data distributions and correlations.
+3. **Model Selection & Training:** Train models like Decision Tree, Naive Bayes, Support Vector Machine, and Random Forest. 
+4. **Model Evaluation:** Test accuracy and save the best-performing model (typically using `pickle` or `joblib`).
+5. **Integration:** Connect the saved ML model to the backend server to process HTTP requests from the front-end form.
+
+## Algorithms Used
+* Random Forest Classifier (or whichever algorithm yielded your highest accuracy).
+
+## Data Flow
+User Input -> Web Backend -> ML Prediction Model -> Result Generation -> User Interface.

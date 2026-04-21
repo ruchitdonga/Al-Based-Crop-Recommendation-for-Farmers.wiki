@@ -1,7 +1,7 @@
 # AI-Based Crop Recommendation for Farmers
 
-**Team Members:** [Your Name, Roll No, GitHub Profile Links]  
-**Guide / Faculty Name:** [Faculty Name]  
+**Team Members:** [Niyush Bhandare, 2409222, Krish Powar, 2408361, Ruchit Donga, 2410885]  
+**Guide / Faculty Name:** [Yogesh Jadhav]  
 **Project Domain:** Artificial Intelligence / Machine Learning  
 
 ## Short Description
